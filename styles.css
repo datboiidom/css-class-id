@@ -1,0 +1,31 @@
+body{
+    background-color: aliceblue;
+}
+
+.vegetarian {
+    color: seagreen;
+}
+
+#crowd-favorite {
+    font-style: italic;
+    color: darkorange;
+}
+
+#new{
+    font-size: 20px;
+}
+
+#chef-special{
+    font-style: italic;
+}
+
+.spicy{
+    color: red;
+}
+
+h1{
+    font-family: sans-serif;
+}
+h2{
+    font-family: sans-serif;
+}
